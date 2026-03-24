@@ -1,0 +1,9 @@
+# Compilados Java
+*.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
